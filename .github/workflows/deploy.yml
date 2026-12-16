@@ -1,4 +1,6 @@
-name: Deploy Zensical to GitHub Pages
+- name: Install dependencies
+  run: |
+    pip install zensical mkdocs-git-revision-date-localized-plugin
 
 on:
   push:
