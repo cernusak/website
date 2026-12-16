@@ -37,9 +37,25 @@ extra_css:
 
 nav:
   - Home: index.md
-  - Projects:
-    - KDE Custom Lockscreen: kde-lockscreen.md
-  - Homelab: homelab.md
+  - System Administrator:
+    - Projects:
+      - KDE Lockscreen: sysadmin/projects/kde-lockscreen.md
+      - Home Server: sysadmin/projects/home-server.md
+      - Network: sysadmin/projects/network.md
+    - Homelab:
+      - Overview: sysadmin/homelab/index.md
+    - Docker:
+      - Overview: sysadmin/docker/index.md
+      - Portainer: sysadmin/docker/portainer.md
+      - Twitch Drops Miner: sysadmin/docker/twitch-drops-miner.md
+  - Sak:
+    - Gaming Setup: sak/setup.md
+    - Linux:
+      - My Linux Desktop: sak/linux/desktop.md
+      - Distro of Choice: sak/linux/distro.md
+    - Windows:
+      - Optimization Guide: sak/windows/optimization.md
+      - Personalization Guide: sak/windows/personalization.md
 
 plugins:
   - search
