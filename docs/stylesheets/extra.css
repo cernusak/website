@@ -64,26 +64,28 @@ h1, h2, h3, h4, h5, h6,
   gap: 0.4rem;
 }
 
-/* 1. Register the Planet Kosmos font */
+/* 1. Register Planet Kosmos Font */
 @font-face {
   font-family: 'Planet Kosmos';
   src: url('../assets/fonts/PlanetKosmos.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
+  font-display: swap;
 }
 
-/* 2. Target the 'Sak' top navigation tab */
-.md-tabs__item:nth-child(3) .md-tabs__link {
+/* 2. Target the 'Sak' navigation tab in the top header */
+.md-tabs__item:nth-child(3) .md-tabs__link,
+.md-tabs__link[href*="sak"] {
   font-family: 'Planet Kosmos', sans-serif !important;
-  font-size: 1.15rem; /* Planet Kosmos can run small, so we bump the size slightly */
+  font-size: 1.25rem !important; /* Bump size so it stands out */
   letter-spacing: 0.05em;
   text-transform: none;
 }
 
-/* 3. Also style 'Sak' if viewed on mobile / drawer sidebar */
-.md-nav--primary > .md-nav__list > .md-nav__item:nth-child(3) > .md-nav__link {
+/* 3. Target 'Sak' in the left-hand sidebar (mobile or non-tab view) */
+.md-nav__link[href*="sak"],
+.md-nav__item:nth-child(3) > .md-nav__link {
   font-family: 'Planet Kosmos', sans-serif !important;
-  font-size: 1.1rem;
 }
 
 
