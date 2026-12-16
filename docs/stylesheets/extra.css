@@ -70,14 +70,13 @@ h1, h2, h3, h4, h5, h6,
    4. TIMESTAMPS & SUBTITLES
    ========================================== */
 
-/* Style our custom top subtitle */
-.last-updated-subtitle {
-  font-family: 'Geist Mono', monospace;
+/* Style the native revision date in Geist Mono */
+.md-source-file,
+.md-content__meta,
+.git-revision-date-localized {
+  font-family: 'Geist Mono', SFMono-Regular, Consolas, Menlo, monospace !important;
   font-size: 0.8rem;
-  color: var(--md-default-fg-color--light);
-  margin-top: 0.2rem;
-  margin-bottom: 1.2rem;
-  opacity: 0.7;
+  opacity: 0.75;
 }
 
 /* HIDE the default bottom/extra theme-injected git timestamp */
