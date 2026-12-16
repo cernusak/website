@@ -59,3 +59,7 @@ nav:
 
 plugins:
   - search
+  - git-revision-date-localized:
+      type: date # Displays as e.g. "December 16, 2026"
+      enable_creation_date: false
+      fallback_to_build_date: true
