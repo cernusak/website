@@ -1,6 +1,4 @@
-- name: Install dependencies
-  run: |
-    pip install zensical mkdocs-git-revision-date-localized-plugin
+name: Deploy Zensical to GitHub Pages
 
 on:
   push:
@@ -21,28 +19,28 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout Code with Full Git History
-        uses: actions/checkout@v4.2.2 # Fixed version
+        uses: actions/checkout@v4.2.2
         with:
           fetch-depth: 0
 
       - name: Setup Pages
-        uses: actions/configure-pages@v5.0.0 # Fixed version
+        uses: actions/configure-pages@v5.0.0
 
       - name: Set up Python
-        uses: actions/setup-python@v5.3.0 # Fixed version
+        uses: actions/setup-python@v5.3.0
         with:
           python-version: 3.x
 
       - name: Install dependencies
         run: |
-          pip install zensical
+          pip install zensical mkdocs-git-revision-date-localized-plugin
 
       - name: Build site
         run: |
           zensical build --clean -f zensical.yml
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3.0.1 # Fixed version
+        uses: actions/upload-pages-artifact@v3.0.1
         with:
           path: site
 
@@ -55,4 +53,4 @@ jobs:
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
-        uses: actions/deploy-pages@v4.0.5 # Fixed version
+        uses: actions/deploy-pages@v4.0.5
