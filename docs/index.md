@@ -6,7 +6,7 @@ I use this space to keep an organized, version-controlled record of my builds an
 
 ---
 
-## 🛠️ Focus Areas
+## Focus Areas
 
 | Section | Focus | Description |
 |---|---|---|
@@ -15,7 +15,7 @@ I use this space to keep an organized, version-controlled record of my builds an
 
 ---
 
-## 🛰️ About Me
+## About Me
 
 I am a technical contractor working within secure enterprise and defense environments. My focus is on configuring stable, secure, and highly optimized systems—whether it is securing enterprise networks at work or self-hosting and configuring customized Linux environments in my personal lab.
 
