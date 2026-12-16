@@ -1,9 +1,34 @@
 site_name: j.Cernusak
 site_author: Jeremiah Cernusak
-site_description: Documentation and showcase of my homelab, projects, and custom systems.
+site_description: Documentation and showcase of my homelab, projects, and custom designs.
 
 theme:
-  name: shadcn
+  name: material
+  font:
+    text: Geist
+    code: Geist Mono
+  palette:
+    # 1. Dark Mode (Default)
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    # 2. Light Mode (Fallback)
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs      # Top horizontal tabs
+    - navigation.sections  # Sections inside sidebars
+    - search.suggest       # Search bar autocompletions
+    - search.highlight     # Highlight search terms in pages
 
 extra_css:
   - stylesheets/extra.css
@@ -14,9 +39,5 @@ nav:
     - KDE Custom Lockscreen: kde-lockscreen.md
   - Homelab: homelab.md
 
-markdown_extensions:
-  - admonition
-  - codehilite
-  - fenced_code
-  - footnotes
-  - tables
+plugins:
+  - search
