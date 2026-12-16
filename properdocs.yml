@@ -4,6 +4,7 @@ site_description: Documentation and showcase of my homelab, projects, and custom
 
 theme:
   name: material
+  logo: material/console
   font:
     text: Geist
     code: Geist Mono
