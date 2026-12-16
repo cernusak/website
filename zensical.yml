@@ -4,9 +4,10 @@ site_description: Documentation and showcase of my homelab, projects, and custom
 
 theme:
   name: material
-  custom_dir: theme_overrides
+  font:
+    text: Geist
+    code: Geist Mono
   palette:
-    # 1. Dark Mode (Default)
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: custom
@@ -14,7 +15,6 @@ theme:
       toggle:
         icon: material/brightness-4
         name: Switch to light mode
-    # 2. Light Mode (Fallback)
     - media: "(prefers-color-scheme: light)"
       scheme: default
       primary: custom
@@ -23,11 +23,11 @@ theme:
         icon: material/brightness-7
         name: Switch to dark mode
   features:
-    - navigation.tabs      # Top horizontal tabs
-    - navigation.sections  # Sections inside sidebars
-    - navigation.expand    # Expands nested sub-menus by default
-    - search.suggest       # Search bar autocompletions
-    - search.highlight     # Highlight search terms in pages
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
 
 extra_css:
   - stylesheets/extra.css
@@ -57,6 +57,6 @@ nav:
 plugins:
   - search
   - git-revision-date-localized:
-      type: date # Displays as e.g. "December 16, 2026"
+      type: date
       enable_creation_date: false
       fallback_to_build_date: true
