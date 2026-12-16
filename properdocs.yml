@@ -28,6 +28,7 @@ theme:
   features:
     - navigation.tabs      # Top horizontal tabs
     - navigation.sections  # Sections inside sidebars
+    - navigation.expand    # Expands nested sub-menus by default
     - search.suggest       # Search bar autocompletions
     - search.highlight     # Highlight search terms in pages
 
