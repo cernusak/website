@@ -1,5 +1,17 @@
+/* 1. Import Geist and Geist Mono from CDN */
 @import url('https://cdn.jsdelivr.net/npm/geist@1.3.0/dist/core.css');
 @import url('https://cdn.jsdelivr.net/npm/geist@1.3.0/dist/mono.css');
+
+/* 2. Apply Geist Sans as the main system font */
+:root, body, .md-typeset, .md-nav, .md-header, .md-tabs {
+  font-family: 'Geist Sans', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif !important;
+}
+
+/* 3. Apply Geist Mono to all code elements, terminal blocks, and custom dates */
+code, kbd, pre, samp, .last-updated-subtitle {
+  font-family: 'Geist Mono', SFMono-Regular, Consolas, Menlo, monospace !important;
+}
+
 
 body {
   font-family: 'Geist Sans', sans-serif !important;
