@@ -1,0 +1,35 @@
+:root, [data-md-color-scheme="slate"] {
+  /* Main background (Darkest Grey) */
+  --md-default-bg-color: #141414;
+  --md-default-bg-color--light: #141414;
+
+  /* Card and sidebar background (Slightly lighter grey) */
+  --md-card-bg-color: #2c2c2c;
+  --md-code-bg-color: #2c2c2c;
+
+  /* Text color specs */
+  --md-default-fg-color: #e3e3e3;
+  --md-default-fg-color--light: rgba(227, 227, 227, 0.7);
+  --md-default-fg-color--lighter: rgba(227, 227, 227, 0.3);
+
+  /* Your Lime Green Accent color (#98fc03) */
+  --md-primary-fg-color: #98fc03;
+  --md-primary-fg-color--light: #b4ff3d;
+  --md-primary-fg-color--dark: #7ec700;
+  --md-accent-fg-color: #98fc03;
+  
+  /* Link hover states & active indicators */
+  --md-typeset-a-color: #98fc03;
+  --md-typeset-color: #e3e3e3;
+}
+
+/* Adjust top header bar visibility with dark grey and lime accent */
+[data-md-color-scheme="slate"] .md-header {
+  background-color: #2c2c2c;
+  color: #98fc03;
+}
+
+/* Make horizontal tabs bar match the palette */
+[data-md-color-scheme="slate"] .md-tabs {
+  background-color: #141414;
+}
