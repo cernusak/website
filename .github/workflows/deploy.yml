@@ -38,7 +38,8 @@ jobs:
 
       - name: Build site
         run: |
-          zensical build --clean
+          zensical build --clean -f zensical.yml
+
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
