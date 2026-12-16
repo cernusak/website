@@ -5,7 +5,7 @@ site_description: A documentation-style showcase of my homelab, projects, and cu
 theme:
   name: material
   font:
-    text: Inter
+    text: Geist
     code: Geist Mono
   palette:
     # 1. Dark Mode (Default)
