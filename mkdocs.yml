@@ -1,44 +1,43 @@
-site_name: My Portfolio & Homelab
+site_name: Jeremiah Cernusak - SysAdm
 site_author: Jeremiah Cernusak
-site_description: A documentation 
+site_description: A documentation-style showcase of my homelab, projects, and custom designs.
 
 theme:
-    name: material
-    font:
-        text: Inter
-        code: Geist Mono
-    palette:
-        # Dark Mode (Default)
-        - Media "(prefers-color-scheme: dark)"
-        scheme: slate
-        primary: custom
-        accent: custom
-        toggle:
-            icon: material/brightness-4
-            name: Switch to light mode
-        # Light Mode (Fallback if toggled)
-        - media: "(prefers-color-scheme: light)"
-        scheme: default
-        primary: custom
-        accent: custom
-        toggle:
-            icon: material/brightness-7
-            name: switch to dark mode
-    features:
-    - nativation.tabs
-    - navigations.sections
+  name: material
+  font:
+    text: Inter
+    code: Geist Mono
+  palette:
+    # 1. Dark Mode (Default)
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+    # 2. Light Mode (Fallback if toggled)
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+  features:
+    - navigation.tabs
+    - navigation.sections
     - search.suggest
     - search.highlight
-    
-# Custom Color Variables Override
+
 extra_css:
-    - stylesheets/extra.css
-    
+  - stylesheets/extra.css
+
 nav:
-    - Home: index.md
-    - Projects:
-        - KDE Custom Lockscreen: kde-lockscreen.md
-    - Homelab: homelab.md
-    
+  - Home: index.md
+  - Projects:
+    - KDE Custom Lockscreen: kde-lockscreen.md
+  - Homelab: homelab.md
+
 plugins:
-    - search
+  - search
