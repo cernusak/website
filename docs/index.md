@@ -6,15 +6,6 @@ I use this space to keep an organized, version-controlled record of my builds an
 
 ---
 
-## Focus Areas
-
-| Section | Focus | Description |
-|---|---|---|
-| **[KDE Custom Lockscreen](kde-lockscreen.md)** | Desktop Environment | Custom Qt/QML and configuration files for a personalized, functional KDE desktop environment. |
-| **[Homelab](homelab.md)** | Infrastructure & Self-Hosting | Documentation of my home network, hardware virtualization, containerized services, and secure remote access. |
-
----
-
 ## About Me
 
 I am a technical contractor working within secure enterprise and defense environments. My focus is on configuring stable, secure, and highly optimized systems—whether it is securing enterprise networks at work or self-hosting and configuring customized Linux environments in my personal lab.
