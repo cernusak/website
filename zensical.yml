@@ -48,8 +48,10 @@ nav:
   - Sak:
     - Gaming Setup: sak/setup.md
     - Linux:
-      - My Linux Desktop: sak/linux/desktop.md
-      - Distro of Choice: sak/linux/distro.md
+      - My Linux Desktop: 
+        - Overview: sak/linux/desktop.md
+        - Dotfiles: sak/linux/dotfiles.md
+        - Distro of Choice: sak/linux/distro.md
     - Windows:
       - Optimization Guide: sak/windows/optimization.md
       - Personalization Guide: sak/windows/personalization.md
