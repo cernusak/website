@@ -1,5 +1,5 @@
-Dotfiles & Configuration Management
-My system configurations are managed via a private GitHub repository (`cernusak/dotfiles`) using GNU Stow to safely symlink dotfiles into the home directory.
+# Dotfiles & Configuration Management
+
 ---
 📁 1. The Stow Repository Structure (`~/.dotfiles`)
 ```text
