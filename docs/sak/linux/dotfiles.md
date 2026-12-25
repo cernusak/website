@@ -1,6 +1,5 @@
 # Dotfiles & Configuration Management
 
----
 📁 1. The Stow Repository Structure (`~/.dotfiles`)
 ```text
 ~/.dotfiles/
